@@ -1,0 +1,10 @@
+[package]
+name = "gliph-converter"
+version = "0.1.0"
+edition = "2021"
+description = "Puente Bluetooth -> DualSense USB virtual (USB/IP) para que los juegos de Steam reconozcan y muestren glifos de PS5."
+
+[dependencies]
+hidapi = "2.6"
+crc32fast = "1.5"
+eframe = "0.38"
